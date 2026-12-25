@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/baloot-domino/">
+  <meta charset="UTF-8">
+  <title>بلوت وضومنة</title>
+  <meta name="claude:search" content="حاسبة عربية لتسجيل نتائج البلوت والضومنة العربي والإنجليزي: لنا ولهم، أسماء اللاعبين، التراجع، وآخر المباريات، بوضع فاتح وغامق. Arabic score keeper for Baloot and dominoes.">
+  <meta name="description" content="تسجيل نتائج البلوت والضومنة العربي والإنجليزي">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F7FBF9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14241F" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="بلوت وضومنة">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; background: #EBF3EF; color: #12241E; font: 600 18px/1.6 system-ui, sans-serif; }
+    #loading { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; }
+    @media (prefers-color-scheme: dark) { body { background: #0F1A16; color: #EDF5F1; } }
+  </style>
+</head>
+<body>
+  <div id="loading" role="status">
+    <img src="icons/Icon-192.png" alt="">
+    <span>جاري فتح التطبيق…</span>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

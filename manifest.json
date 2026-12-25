@@ -1,0 +1,36 @@
+{
+  "name": "حاسبة البلوت والضومنة",
+  "short_name": "بلوت وضومنة",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#EBF3EF",
+  "theme_color": "#1A7A5B",
+  "description": "تسجيل نتائج البلوت والضومنة العربي والإنجليزي",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl"
+}
